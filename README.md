@@ -132,6 +132,9 @@ Es poden canviar a `config/llindars.json` sense tocar el codi.
 - La consola de Windows pot no mostrar alguns caràcters (σ, ·): el programa els substitueix en lloc de fallar.
 - Decidir què fer quan una mètrica no es pot calcular (per exemple, el jitter amb un sol paquet rebut): es mostra "n/d" i no es té en compte per classificar.
 - Retard respecte de la planificació del L2: la beta s'ha fet en menys dies dels previstos.
+- Instal·lació de Git i primers commits en grup: en un dels ordinadors no hi havia Git instal·lat i el CMD no reconeixia l'ordre, així que primer l'hem hagut d'instal·lar i aprendre a fer servir el flux de treball bàsic (configurar la identitat, fer commits..,)
+- Preparació de dades de prova sintètiques: crear a mà fitxers CSV amb casos concrets per poder provar pics de latència, ràfegues de pèrdua i tots els tipus d'error possibles.
+- Control d'errors sense traces de Python: assegurar que cap entrada incorrecta (fitxer inexistent, carpeta, columnes que falten, fitxer de llindars invàlid o arguments erronis) provoqui una excepció sinó un missatge clar a la terminal amb codi de sortida 1.
 
 **Feina pendent per a l'entrega final**
 
