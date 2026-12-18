@@ -1,0 +1,9 @@
+{
+  "global": { "latencia": [50, 100, 200], "jitter": [10, 20, 40], "perdua": [0.5, 1, 3] },
+  "usos": {
+    "navegacio":    { "latencia": [100, 300], "jitter": [50, 100], "perdua": [1, 3] },
+    "videotrucada": { "latencia": [150, 300], "jitter": [20, 30],  "perdua": [0.5, 1] },
+    "jocs":         { "latencia": [50, 100],  "jitter": [10, 20],  "perdua": [0.5, 1] }
+  },
+  "anomalies": { "k": 3, "sigma_min_ms": 1, "min_rafega": 3 }
+}
